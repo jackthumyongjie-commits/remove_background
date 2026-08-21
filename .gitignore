@@ -1,0 +1,30 @@
+# Environment / secrets
+.env
+.env.*
+
+# Local config with real keys (keep config.php as template with placeholder)
+# Uncomment the next line if you store a real key only in a local override:
+# config.local.php
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Uploaded and generated images
+uploads/*
+!uploads/.htaccess
+!uploads/index.html
+outputs/*
+!outputs/.htaccess
+!outputs/index.html
+
+# Local history data
+data/history.json
+data/*
+!data/.htaccess
+
+# Logs
+*.log

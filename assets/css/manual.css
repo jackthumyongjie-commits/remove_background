@@ -1,0 +1,163 @@
+/**
+ * ClearCut — User Manual styles
+ */
+
+.manual-main {
+    padding-top: 2rem;
+}
+
+.manual-layout {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.manual-toc {
+    position: sticky;
+    top: 5rem;
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1rem 1.1rem;
+    backdrop-filter: blur(8px);
+}
+
+.toc-label {
+    margin: 0 0 0.65rem;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ink-soft);
+    font-weight: 600;
+}
+
+.manual-toc ol {
+    margin: 0;
+    padding-left: 1.1rem;
+    display: grid;
+    gap: 0.45rem;
+}
+
+.manual-toc a {
+    text-decoration: none;
+    color: var(--ink-soft);
+    font-size: 0.92rem;
+}
+
+.manual-toc a:hover,
+.manual-toc a.is-active {
+    color: var(--accent);
+}
+
+.manual-content {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 1.75rem;
+}
+
+.manual-header {
+    margin-bottom: 1.75rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.manual-header h1 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: clamp(1.9rem, 4vw, 2.5rem);
+    letter-spacing: -0.03em;
+}
+
+.manual-section {
+    margin-bottom: 2rem;
+    scroll-margin-top: 5.5rem;
+}
+
+.manual-section h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.25rem;
+    letter-spacing: -0.02em;
+}
+
+.manual-section p,
+.manual-section li {
+    color: var(--ink-soft);
+}
+
+.manual-section strong {
+    color: var(--ink);
+}
+
+.steps-list {
+    margin: 0;
+    padding-left: 1.2rem;
+    display: grid;
+    gap: 0.55rem;
+}
+
+.interface-list {
+    margin: 0;
+    display: grid;
+    gap: 0.9rem;
+}
+
+.interface-list dt {
+    font-weight: 650;
+    color: var(--ink);
+}
+
+.interface-list dd {
+    margin: 0.2rem 0 0;
+    color: var(--ink-soft);
+}
+
+.faq-list {
+    display: grid;
+    gap: 0.55rem;
+}
+
+.faq-list details {
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    padding: 0.75rem 1rem;
+    background: #f8fbf9;
+}
+
+.faq-list summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.faq-list details[open] summary {
+    margin-bottom: 0.45rem;
+}
+
+.faq-list p {
+    margin: 0;
+}
+
+.manual-back {
+    margin: 2rem 0 0;
+}
+
+.manual-content code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.9em;
+    background: #eef5f1;
+    padding: 0.1em 0.35em;
+    border-radius: 4px;
+}
+
+@media (max-width: 860px) {
+    .manual-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .manual-toc {
+        position: static;
+    }
+}

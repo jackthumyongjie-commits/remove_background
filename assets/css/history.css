@@ -1,0 +1,121 @@
+/**
+ * ClearCut — History page styles
+ */
+
+.history-hero {
+    margin-bottom: 1.25rem;
+}
+
+.history-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.history-count {
+    margin: 0;
+    font-weight: 600;
+    color: var(--ink-soft);
+}
+
+.history-toolbar-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+}
+
+.history-empty {
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+}
+
+.history-empty > p:first-child {
+    margin: 0 0 0.35rem;
+    font-family: var(--display);
+    font-size: 1.45rem;
+    font-weight: 700;
+}
+
+.history-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.history-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    animation: rise 0.4s ease both;
+}
+
+.history-card-media {
+    min-height: 180px;
+    max-height: 220px;
+    display: grid;
+    place-items: center;
+    padding: 0.75rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.history-card-media img {
+    max-height: 190px;
+    width: 100%;
+    object-fit: contain;
+}
+
+.history-card-body {
+    padding: 0.95rem 1rem 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    flex: 1;
+}
+
+.history-card-title {
+    margin: 0;
+    font-size: 0.98rem;
+    line-height: 1.35;
+    word-break: break-word;
+}
+
+.history-card-meta {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: 0.85rem;
+}
+
+.history-card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: auto;
+    padding-top: 0.55rem;
+}
+
+.history-card-actions .btn {
+    flex: 1 1 auto;
+    padding: 0.55rem 0.8rem;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 560px) {
+    .history-toolbar {
+        align-items: stretch;
+    }
+
+    .history-toolbar-actions {
+        width: 100%;
+    }
+
+    .history-toolbar-actions .btn {
+        flex: 1 1 auto;
+    }
+}
